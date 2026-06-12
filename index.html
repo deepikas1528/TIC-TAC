@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe | Human vs Computer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tic Tac Toe</h1>
+      <p>Play against the computer or with a friend.</p>
+    </header>
+
+    <section class="options">
+      <div class="mode-select">
+        <label>Choose mode:</label>
+        <select id="gameMode">
+          <option value="human">Human vs Human</option>
+          <option value="computer" selected>Human vs Computer</option>
+        </select>
+      </div>
+      <div class="symbol-select">
+        <label>Choose your symbol:</label>
+        <select id="playerSymbol">
+          <option value="X" selected>X</option>
+          <option value="O">O</option>
+        </select>
+      </div>
+      <button id="restartButton">Restart Game</button>
+    </section>
+
+    <main>
+      <div class="status-panel">
+        <div class="status" id="status">Click a square to start.</div>
+        <div class="scoreboard">
+          <div>Player X: <span id="scoreX">0</span></div>
+          <div>Player O: <span id="scoreO">0</span></div>
+          <div>Ties: <span id="scoreTie">0</span></div>
+        </div>
+      </div>
+
+      <div class="board" id="board">
+        <button class="cell" data-index="0"></button>
+        <button class="cell" data-index="1"></button>
+        <button class="cell" data-index="2"></button>
+        <button class="cell" data-index="3"></button>
+        <button class="cell" data-index="4"></button>
+        <button class="cell" data-index="5"></button>
+        <button class="cell" data-index="6"></button>
+        <button class="cell" data-index="7"></button>
+        <button class="cell" data-index="8"></button>
+      </div>
+    </main>
+
+    <footer>
+      <p>Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
